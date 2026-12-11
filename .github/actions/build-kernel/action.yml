@@ -1304,7 +1304,7 @@ runs:
         # SukiSU-Nova 版本名默认带 @分支名 后缀，改写为品牌标识
         if [ -f "$GITHUB_WORKSPACE/scripts/ksu_post_setup.sh" ]; then
           bash "$GITHUB_WORKSPACE/scripts/ksu_post_setup.sh" "$KSU_FOLDER" sukisu
-          echo "✅ SukiSU-Nova 版本标识已注入 @LingLuo"
+          echo "✅ SukiSU-Nova 版本标识已注入 @AstraVeil0207"
         fi
 
         # ── Kernel-tree API compatibility for SukiSU-Nova ──
@@ -1447,7 +1447,7 @@ runs:
         # BakaSU 的 REPO_NAME 决定版本名品牌后缀，改写为品牌标识
         if [ -f "$GITHUB_WORKSPACE/scripts/ksu_post_setup.sh" ]; then
           bash "$GITHUB_WORKSPACE/scripts/ksu_post_setup.sh" "$KSU_FOLDER" bakasu
-          echo "✅ BakaSU 版本标识已注入 @LingLuo"
+          echo "✅ BakaSU 版本标识已注入 @AstraVeil0207"
         fi
         cd KernelSU/kernel
 
