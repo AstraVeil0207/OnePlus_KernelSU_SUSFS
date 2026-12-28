@@ -1,5 +1,5 @@
 # 📱 OnePlusOSS Kernel Tracker
-> **Last Update:** Sun Dec 27 17:52:28 UTC 2026 (UTC)
+> **Last Update:** Mon Dec 28 05:10:56 UTC 2026 (UTC)
 Daily automated report for OnePlus Kernel branches.
 ### 📓 Kernel Manifests Report
 <details><summary><b>kernel_manifest</b></summary>
@@ -170,16 +170,25 @@ Daily automated report for OnePlus Kernel branches.
 | oneplus_ace_6t.xml | ✅ |
 
 ---
-#### Branch: `oneplus/sm8850` 🔄 Updated
+#### Branch: `oneplus/sm8850` ✅
 * **Latest Commit:** `7bd020f`
 
 | File Name | Status |
 | :--- | :--- |
 | README.md | ✅ |
-| oneplus_15.xml | 📝 Modified |
+| oneplus_15.xml | ✅ |
 | oneplus_15t.xml | ✅ |
 | oneplus_pad_3_pro.xml | ✅ |
 | oneplus_pad_4.xml | ✅ |
+
+---
+#### Branch: `oneplus/sm8975` 🆕
+* **Latest Commit:** `9a0a4af`
+
+| File Name | Status |
+| :--- | :--- |
+| README.md | 🆕 New |
+| oneplus_16.xml | 🆕 New |
 
 ---
 </details>
@@ -188,7 +197,7 @@ Daily automated report for OnePlus Kernel branches.
 ### 🛠 Kernel Trees Report
 <details><summary><b>android_kernel_common_oneplus_sm8975</b></summary>
 
-#### Branch: `oneplus/sm8975_c_17.0_oneplus_16` 🆕
+#### Branch: `oneplus/sm8975_c_17.0_oneplus_16` ✅
 * **Kernel Version:** `6.18.21`
 * **Commit SHA:** `4c72a99`
 * **Message:** Synchronize code for OnePlus PYB110_17.0.0.133(CN01)
@@ -196,7 +205,7 @@ Daily automated report for OnePlus Kernel branches.
 </details>
 <details><summary><b>android_kernel_oneplus_sm8975</b></summary>
 
-#### Branch: `oneplus/sm8975_c_17.0_oneplus_16` 🆕
+#### Branch: `oneplus/sm8975_c_17.0_oneplus_16` ✅
 * **Kernel Version:** `6.11.0`
 * **Commit SHA:** `0e4693b`
 * **Message:** Synchronize code for OnePlus PYB110_17.0.0.133(CN01)
