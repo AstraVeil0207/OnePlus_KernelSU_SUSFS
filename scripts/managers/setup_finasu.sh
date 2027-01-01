@@ -154,7 +154,7 @@ fi
 # 内核完整版本号（KSU_VERSION_FULL，形如 v<tag>-<sha>@<branch>）分支段校准：
 # 工作流以 --detach 检出（master / 管理器对齐提交），rev-parse --abbrev-ref
 # 返回 "HEAD"，管理器「内核完整版本」显示 v1.0.x-xxxx@HEAD。
-# 与 SukiSU-Nova/BakaSU 一致替换为品牌名 @LingLuo（set_version_label.sh finasu 模式）
+# 与 SukiSU-Nova/BakaSU 一致替换为品牌名 @AstraVeil0207（set_version_label.sh finasu 模式）
 bash "$manager_dir/set_version_label.sh" "$KSU_FOLDER" finasu
 grep -qF 'KSU_VERSION_FULL := v$(if $(KSU_VERSION_TAG),$(KSU_VERSION_TAG),unknown)-$(KSU_VERSION_SHA)@AstraVeil0207' KernelSU/kernel/Kbuild \
   || { echo "::error::FinaSU 内核完整版本号分支段替换失败（上游 Kbuild 版本行可能已变化）"; exit 1; }
